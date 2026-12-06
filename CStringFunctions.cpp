@@ -37,4 +37,21 @@ int charcnt(char* ptr, char c) {
 	return count;
 }
 
+// Returns the number of runs of a repeated (non-blank) character.
+// A run of 5 s's counts once
+int repeat(char* ptr) {
+	int count = 0;
+	while (*ptr != '\0') {
+		if (*ptr != ' ' && *(ptr + 1) == *ptr) {
+			count++;
+			char run = *ptr;
+			while (*ptr == run) //skip while run
+				ptr++;
+		}
+		else
+			ptr++;
+	}
+	return count;
+}
+
 //
