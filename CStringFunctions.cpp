@@ -26,3 +26,15 @@ int main(void) {
 	return 0;
 }
 
+// Returns how many times c occurs in the string.
+int charcnt(char* ptr, char c) {
+	int count = 0;
+	while (*ptr != '\0') {
+		if (*ptr == c)
+			count++;
+		ptr++;
+	}
+	return count;
+}
+
+//
