@@ -9,8 +9,8 @@ int repeat(char* ptr);
 void reverse(char* ptr);
 
 int main(void) {
-	char str[81]; // up to 80 char plus null
-	char c = '\0'; // char to count
+	char str[81];					// up to 80 char plus null
+	char c = '\0';					// char to count
 
 	// Ask for user input
 	cout << "Enter a string: ";
@@ -45,7 +45,7 @@ int repeat(char* ptr) {
 		if (*ptr != ' ' && *(ptr + 1) == *ptr) {
 			count++;
 			char run = *ptr;
-			while (*ptr == run) //skip while run
+			while (*ptr == run)		//skip while run
 				ptr++;
 		}
 		else
@@ -54,4 +54,20 @@ int repeat(char* ptr) {
 	return count;
 }
 
-//
+// Reverses the string in place
+void reverse(char* ptr) {
+	char* end = ptr;
+	while (*end != '\0')
+		end++;
+	if (end == ptr)					// empty string
+		return;
+	end--;							// last real character
+	while (ptr < end) {
+		char temp = *ptr;
+		*ptr = *end;
+		*end = temp;
+		ptr++;
+		end--;
+
+	}
+}
