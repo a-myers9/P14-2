@@ -9,5 +9,20 @@ int repeat(char* ptr);
 void reverse(char* ptr);
 
 int main(void) {
+	char str[81]; // up to 80 char plus null
+	char c = '\0'; // char to count
 
+	// Ask for user input
+	cout << "Enter a string: ";
+	cin.getline(str, 81);
+	cout << "Enter a character: ";
+	cin.get(c);
+
+	cout << "The character " << c << " appears " << charcnt(str, c) << " times in the string." << endl;
+	cout << "There are " << repeat(str) << " repeated characters in the string." << endl;
+
+	reverse(str);
+	cout << "The reversed string is: " << str << endl;
+	return 0;
 }
+
