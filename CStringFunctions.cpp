@@ -54,7 +54,7 @@ int repeat(char* ptr) {
 	return count;
 }
 
-// Reverses the string in place
+// Reverses the string in place.
 void reverse(char* ptr) {
 	char* end = ptr;
 	while (*end != '\0')
